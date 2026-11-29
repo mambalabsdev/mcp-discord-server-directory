@@ -214,7 +214,7 @@ server.registerTool(
       "Search Discord's public server directory (discord.com/servers) by keyword, browse a category, or look up servers by directory link. Returns one row per server with name, description, member and online counts, partner and verified marks, locale, and directory link; with details on, also the invite link, keywords, category, boost count, and creation date. Plus a free summary row per search.",
     annotations: {
       title: "Search Discord servers",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
