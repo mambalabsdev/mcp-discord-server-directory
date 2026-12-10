@@ -1,0 +1,49 @@
+{
+  "name": "mamba-discord-server-directory",
+  "displayName": "Discord Server Directory",
+  "version": "1.0.4",
+  "description": "MCP server for Discord Server Directory: public Discord servers by keyword or category with member counts.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/discord-server-directory",
+  "repository": "https://github.com/mambalabsdev/mcp-discord-server-directory",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "discord",
+    "discord-servers",
+    "community",
+    "directory",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/discord-server-directory",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-discord-server-directory/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-discord-server-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-discord-server-directory@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

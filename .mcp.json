@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-discord-server-directory"
+        "@mambalabsdev/mcp-discord-server-directory@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
