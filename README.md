@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Discord Server Directory actor on Apify. Public Discord servers by keyword, as rows.
 
+![Discord Server Directory output sample](docs/screenshots/discord-server-directory.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
