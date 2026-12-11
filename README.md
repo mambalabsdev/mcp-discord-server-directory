@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Discord Server Directory actor on Apify. Public
 
 Takes search terms, a category, or discord.com/servers links and returns one row per public Discord server with name, description, member and online counts, and directory link, plus the invite link, keywords, and category when details are on.
 
+New on 2026-12-11: every row also carries `online_ratio` and `server_age_days`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
